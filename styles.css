@@ -1340,8 +1340,10 @@ button:focus-visible {
   }
 
   .community-orb {
-    top: -87px;
-    left: calc(40.5% + 24px);
+    top: -159px;
+    left: 278px;
+    width: 600px;
+    height: 600px;
   }
 
   .community-graphic__sphere {
@@ -2311,8 +2313,10 @@ button:focus-visible {
   }
 
   .community-orb {
-    top: -87px;
-    left: calc(40.5% + 24px);
+    top: -159px;
+    left: 278px;
+    width: 600px;
+    height: 600px;
   }
 
   .community-graphic__sphere {
@@ -2331,7 +2335,7 @@ button:focus-visible {
   }
 }
 
-@media (min-width: 720px) and (max-width: 899.99px) {
+@media (max-width: 899.99px) {
   .reviews-summary {
     flex-direction: column;
     align-items: center;
@@ -2343,6 +2347,7 @@ button:focus-visible {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding-left: 0;
   }
 
   .reviews-summary__brand {
@@ -2356,6 +2361,7 @@ button:focus-visible {
   .rating-tile {
     flex-basis: 74px;
     align-self: center;
+    transform-origin: center;
   }
 
   .reviews-panel > .community-graphic__character {
@@ -2363,12 +2369,24 @@ button:focus-visible {
   }
 }
 
+@media (min-width: 480px) and (max-width: 899.99px) {
+  .reviews-summary__title {
+    padding-left: clamp(96px, 26vw, 150px);
+  }
+}
+
 @media (max-width: 719.99px) {
   .reviews-panel > .community-graphic__character {
     top: clamp(2px, calc(144px - 31.6vw), 20px);
-    left: clamp(-16px, calc(50% - 160px), 145px);
+    left: clamp(-16px, calc(50% - 193px), 112px);
     width: clamp(80px, 24vw, 108px);
     height: auto;
+  }
+}
+
+@media (max-width: 479.99px) {
+  .reviews-summary__title {
+    padding-left: clamp(32px, 12vw, 72px);
   }
 }
 
