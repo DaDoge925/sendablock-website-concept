@@ -149,7 +149,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0;
   margin: 0;
   background: var(--color-canvas);
   color: var(--color-white);
@@ -1096,6 +1096,56 @@ button:focus-visible {
 }
 
 @media (min-width: 1200px) and (max-width: 1463px) {
+  .info-card__copy {
+    max-width: 52%;
+    padding-top: clamp(72px, 6.5625vw, 105px);
+  }
+
+  .info-card__loungers {
+    width: 46%;
+  }
+
+  .info-card--players .info-card__copy {
+    max-width: 55%;
+    padding-top: clamp(64px, 4.6875vw, 75px);
+  }
+
+  .info-card__fighters {
+    width: 43%;
+  }
+
+  .protection {
+    height: auto;
+    padding-bottom: 48px;
+  }
+
+  .protection-row--three {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: min(100%, 1128px);
+    margin-inline: auto;
+  }
+
+  .protection-row--three .protection-card {
+    width: 100%;
+    height: auto;
+    min-height: 360px;
+  }
+
+  .protection-card {
+    padding: clamp(24px, 2.25vw, 36px);
+  }
+
+  .protection-card h3 {
+    margin-top: clamp(24px, 3.2vw, 49px);
+    font-size: clamp(26px, 2.2vw, 32px);
+  }
+
+  .protection-card p {
+    font-size: clamp(18px, 1.55vw, 24px);
+  }
+
   .reviews {
     display: flex;
     flex-direction: column;
