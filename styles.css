@@ -1086,6 +1086,7 @@ button:focus-visible {
   top: 138px;
   left: -10px;
   display: flex;
+  gap: var(--space-2);
 }
 
 .social-links a {
@@ -1112,27 +1113,27 @@ button:focus-visible {
 }
 
 .social-icon--youtube {
-  width: 40px;
+  width: 44px;
 }
 
 .social-icon--instagram {
-  width: 27px;
-}
-
-.social-icon--discord {
-  width: 36px;
-}
-
-.social-icon--roblox {
   width: 30px;
 }
 
-.social-icon--github {
+.social-icon--discord {
   width: 40px;
 }
 
+.social-icon--roblox {
+  width: 34px;
+}
+
+.social-icon--github {
+  width: 44px;
+}
+
 .social-icon--spotify {
-  width: 48px;
+  width: 52px;
 }
 
 .site-footer__credit {
@@ -1510,27 +1511,27 @@ button:focus-visible {
   }
 
   .social-icon--youtube {
-    width: 30px;
+    width: 32px;
   }
 
   .social-icon--instagram {
-    width: 20px;
+    width: 22px;
   }
 
   .social-icon--discord {
-    width: 25px;
-  }
-
-  .social-icon--roblox {
-    width: 18px;
-  }
-
-  .social-icon--github {
     width: 28px;
   }
 
+  .social-icon--roblox {
+    width: 20px;
+  }
+
+  .social-icon--github {
+    width: 30px;
+  }
+
   .social-icon--spotify {
-    width: 32px;
+    width: 34px;
   }
 }
 
