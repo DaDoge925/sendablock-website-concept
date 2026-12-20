@@ -653,6 +653,7 @@ button:focus-visible {
 }
 
 .community-avatar--three {
+  z-index: 2;
   bottom: 85px;
   left: 178px;
 }
@@ -670,8 +671,9 @@ button:focus-visible {
 
 .community-graphic__character {
   position: absolute;
+  z-index: 1;
   bottom: 0;
-  left: -71px;
+  left: 0;
   width: 281px;
   height: 369px;
   object-fit: contain;
