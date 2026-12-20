@@ -62,6 +62,7 @@
   --review-height: 801px;
   --cta-width: 1296px;
   --cta-height: 422px;
+  --cta-arrow-width: 115px;
   --footer-visible-height: 357px;
 }
 
@@ -437,6 +438,7 @@ button:focus-visible {
   width: 511px;
   height: 335px;
   object-fit: contain;
+  transform: scaleX(-1);
 }
 
 .info-card--players .info-card__copy {
@@ -792,6 +794,7 @@ button:focus-visible {
   height: 75px;
   object-fit: contain;
   pointer-events: none;
+  transform: rotate(-15deg) scaleY(-1);
 }
 
 .rating-tile > strong {
@@ -975,7 +978,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-6);
+  gap: 0;
   margin-top: 48px;
 }
 
@@ -994,10 +997,12 @@ button:focus-visible {
 
 .pixel-arrow {
   display: block;
-  width: 64px;
-  height: 64px;
-  background: var(--color-pink);
-  clip-path: polygon(0 25%, 50% 25%, 50% 0, 100% 50%, 50% 100%, 50% 75%, 0 75%);
+  flex: 0 0 var(--cta-arrow-width);
+  width: var(--cta-arrow-width);
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  pointer-events: none;
 }
 
 .pixel-arrow--right {
@@ -1362,6 +1367,10 @@ button:focus-visible {
     font-size: clamp(40px, 5vw, var(--type-heading));
   }
 
+  :root {
+    --cta-arrow-width: 72px;
+  }
+
   .button--cta {
     width: min(42vw, 400px);
     height: 120px;
@@ -1569,6 +1578,7 @@ button:focus-visible {
 @media (max-width: 767px) {
   :root {
     --edge-gutter: 24px;
+    --cta-arrow-width: 48px;
     --type-copy: 17px;
     --type-display: 30px;
     --type-heading: clamp(38px, 10vw, 52px);
@@ -1973,11 +1983,6 @@ button:focus-visible {
     font-size: 34px;
   }
 
-  .pixel-arrow {
-    width: 30px;
-    height: 30px;
-  }
-
   .call-to-action__character {
     top: auto;
     bottom: 0;
@@ -2035,6 +2040,7 @@ button:focus-visible {
 @media (max-width: 479px) {
   :root {
     --edge-gutter: 18px;
+    --cta-arrow-width: 40px;
   }
 
   .hero-title {
@@ -2082,11 +2088,6 @@ button:focus-visible {
   .button--cta {
     width: min(68%, 260px);
     font-size: 30px;
-  }
-
-  .pixel-arrow {
-    width: 24px;
-    height: 24px;
   }
 
   .site-footer {
