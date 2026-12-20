@@ -402,6 +402,10 @@ button:focus-visible {
   line-height: 1.35;
 }
 
+.info-card--peace .info-card__copy h2 {
+  margin-bottom: var(--space-4);
+}
+
 .info-card__copy p {
   margin: 0;
   font-size: var(--type-copy);
