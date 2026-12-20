@@ -1048,6 +1048,12 @@ button:focus-visible {
   transform: rotate(180deg);
 }
 
+@media (max-width: 799.99px) {
+  .pixel-arrow {
+    display: none;
+  }
+}
+
 .site-footer {
   position: relative;
   display: grid;
@@ -2120,8 +2126,8 @@ button:focus-visible {
 
   .site-footer__brand {
     flex: none;
-    width: 160px;
-    height: 76px;
+    width: 180px;
+    height: 86px;
     margin: 0 auto;
   }
 
@@ -2146,6 +2152,7 @@ button:focus-visible {
     flex-wrap: wrap;
     justify-content: center;
     margin-left: 0;
+    width: 100%;
   }
 
   .social-links a {
@@ -2202,8 +2209,8 @@ button:focus-visible {
   }
 
   .call-to-action__character {
-    width: 64px;
-    height: 128px;
+    width: clamp(44px, 13.75vw, 54px);
+    height: auto;
   }
 
   .call-to-action__content h2 {
@@ -2217,6 +2224,12 @@ button:focus-visible {
 
   .site-footer {
     padding-inline: var(--edge-gutter);
+  }
+
+  .social-links a {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
   }
 }
 
