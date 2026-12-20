@@ -862,13 +862,13 @@ button:focus-visible {
 .rating-tile__reaction {
   position: absolute;
   z-index: 1;
-  right: -62px;
-  bottom: -30px;
+  right: -32px;
+  bottom: -40px;
   width: 89px;
   height: 75px;
   object-fit: contain;
   pointer-events: none;
-  transform: rotate(-15deg) scaleY(-1);
+  transform: rotate(-10deg) scaleY(-1);
 }
 
 .rating-tile__mascot {
@@ -881,6 +881,7 @@ button:focus-visible {
   height: 154px;
   object-fit: contain;
   pointer-events: none;
+  transform: translateX(35px);
 }
 
 .rating-tile > strong {
@@ -2522,10 +2523,11 @@ button:focus-visible {
   }
 
   .rating-tile__reaction {
-    bottom: -60px;
+    bottom: -40px;
   }
 }
 
+/*
 @media (min-width: 560px) and (max-width: 767.99px) {
   .rating-tile__mascot {
     top: clamp(-46px, calc(21px - 8.7vw), -28px);
@@ -2533,20 +2535,22 @@ button:focus-visible {
     height: clamp(105px, calc(15.94vw + 15.74px), 138px);
   }
 }
+*/
 
 @media (max-width: 900px) {
   .rating-tile__reaction {
-    right: -8px;
-    bottom: -60px;
+    right: -30px;
+    bottom: -40px;
   }
 }
 
+/*
 @media (min-width: 900.01px) and (max-width: 1200px) {
   .rating-tile__reaction {
     right: clamp(-50px, calc(118px - 14vw), -8px);
   }
 }
-
+*/
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
