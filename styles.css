@@ -276,6 +276,23 @@ button:focus-visible {
   margin: -98px auto 0;
 }
 
+@media (min-width: 900px) {
+  .site-header {
+    height: 135px;
+  }
+
+  .primary-nav__link {
+    position: absolute;
+    left: 50%;
+    margin: 10px 0 0;
+    transform: translateX(-50%);
+  }
+
+  .hero {
+    margin-top: -82px;
+  }
+}
+
 .hero-copy {
   position: absolute;
   inset: 0 auto 0 0;
