@@ -683,7 +683,6 @@ button:focus-visible {
   left: 0;
   width: 600px;
   height: 600px;
-  animation: community-orb-float 8s ease-in-out infinite;
 }
 
 .community-graphic__sphere {
@@ -715,11 +714,14 @@ button:focus-visible {
 .community-avatar--one {
   top: 76px;
   left: 113px;
+  animation: community-avatar-float 5.5s ease-in-out infinite;
 }
 
 .community-avatar--two {
   top: 210px;
   right: 36px;
+  animation: community-avatar-float 6.5s ease-in-out infinite;
+  animation-delay: -1.5s;
 }
 
 .community-avatar--three {
@@ -728,26 +730,20 @@ button:focus-visible {
   left: 78px;
 }
 
-@keyframes community-orb-float {
+@keyframes community-avatar-float {
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
 
   50% {
-    transform: translate3d(0, -8px, 0);
+    transform: translate3d(0, -10px, 0);
   }
 }
 
 .community-graphic__character {
   position: absolute;
   z-index: 3;
-  top: auto;
-  right: auto;
-  bottom: auto;
-  left: -729px;
-  width: 281px;
-  height: 369px;
   object-fit: contain;
   pointer-events: none;
 }
@@ -757,7 +753,11 @@ button:focus-visible {
 }
 
 .community-graphic__character--desktop {
-  top: 203px;
+  top: 37.1667%;
+  left: -14.1667%;
+  width: 46.8333%;
+  height: auto;
+  aspect-ratio: 281 / 369;
 }
 
 .review-decoration {
@@ -1363,11 +1363,6 @@ button:focus-visible {
 
   .community-graphic__character--desktop {
     display: block;
-    top: 37.45%;
-    left: -99%;
-    width: 38.2%;
-    height: auto;
-    aspect-ratio: 281 / 369;
   }
 
   .community-graphic__character--mobile {
@@ -2458,7 +2453,8 @@ button:focus-visible {
     scroll-behavior: auto;
   }
 
-  .community-orb {
+  .community-avatar--one,
+  .community-avatar--two {
     animation: none;
   }
 
