@@ -2354,6 +2354,7 @@ button:focus-visible {
   }
 
   .rating-tile {
+    flex-basis: 74px;
     align-self: center;
   }
 
@@ -2364,6 +2365,7 @@ button:focus-visible {
 
 @media (max-width: 719.99px) {
   .reviews-panel > .community-graphic__character {
+    top: clamp(2px, calc(144px - 31.6vw), 20px);
     left: clamp(-16px, calc(50% - 160px), 145px);
     width: clamp(80px, 24vw, 108px);
     height: auto;
