@@ -741,12 +741,15 @@ button:focus-visible {
 
 .community-graphic__character {
   position: absolute;
-  z-index: 2;
-  top: 211px;
-  left: -715px;
-  width: 281px;
-  height: 369px;
+  z-index: 3;
+  top: auto;
+  right: auto;
+  bottom: -10px;
+  left: calc(-1 * min(72px, 17vw));
+  width: 117px;
+  height: 154px;
   object-fit: contain;
+  pointer-events: none;
 }
 
 .review-decoration {
@@ -1332,16 +1335,10 @@ button:focus-visible {
     clip-path: inset(24px round var(--radius-review));
   }
 
-  .reviews-panel > .community-graphic__character {
-    top: -20px;
-    left: calc(100% - 338px);
-    width: 117px;
-    height: 154px;
-  }
-
   .community-orb {
     top: -159px;
-    left: 278px;
+    right: -95px;
+    left: auto;
     width: 600px;
     height: 600px;
   }
@@ -2314,7 +2311,8 @@ button:focus-visible {
 
   .community-orb {
     top: -159px;
-    left: 278px;
+    right: -95px;
+    left: auto;
     width: 600px;
     height: 600px;
   }
@@ -2327,12 +2325,6 @@ button:focus-visible {
     display: none;
   }
 
-  .reviews-panel > .community-graphic__character {
-    top: -20px;
-    left: calc(100% - 338px);
-    width: 117px;
-    height: 154px;
-  }
 }
 
 @media (max-width: 899.99px) {
@@ -2364,23 +2356,11 @@ button:focus-visible {
     transform-origin: center;
   }
 
-  .reviews-panel > .community-graphic__character {
-    left: calc(50% - 193px);
-  }
 }
 
 @media (min-width: 480px) and (max-width: 899.99px) {
   .reviews-summary__title {
     padding-left: clamp(96px, 26vw, 150px);
-  }
-}
-
-@media (max-width: 719.99px) {
-  .reviews-panel > .community-graphic__character {
-    top: clamp(2px, calc(144px - 31.6vw), 20px);
-    left: clamp(-16px, calc(50% - 193px), 112px);
-    width: clamp(80px, 24vw, 108px);
-    height: auto;
   }
 }
 
