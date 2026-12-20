@@ -705,8 +705,11 @@ button:focus-visible {
 }
 
 .community-avatar img {
-  width: 36px;
-  height: 36px;
+  width: 56px;
+  height: 56px;
+  border: 3px solid var(--color-pink);
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .community-avatar--one {
