@@ -2490,7 +2490,8 @@ button:focus-visible {
   .rating-tile {
     position: relative;
     left: clamp(24px, 8vw, 36px);
-    margin-bottom: 44px;
+    margin-bottom: 50px;
+    margin-top: 40px;
   }
 
   .rating-tile__reaction {
