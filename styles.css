@@ -864,7 +864,7 @@ button:focus-visible {
   font-size: 48px;
   font-weight: 700;
   line-height: 1;
-  -webkit-text-stroke: 1.5px #31111d;
+  -webkit-text-stroke: 7px #631717;
   paint-order: stroke fill;
 }
 
