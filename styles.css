@@ -391,15 +391,15 @@ button:focus-visible {
   position: relative;
   z-index: 1;
   max-width: 680px;
-  padding: 105px 0 0 31px;
+  padding: 70px 0 0 31px;
 }
 
 .info-card__copy h2 {
-  margin: 0 0 var(--space-4);
+  margin: 0;
   font-family: var(--font-body);
   font-size: var(--type-display);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.35;
 }
 
 .info-card__copy p {
@@ -446,8 +446,13 @@ button:focus-visible {
 .info-card--players .info-card__copy {
   max-width: 655px;
   margin: 0 28px 0 auto;
-  padding: 75px 0 0;
+  padding: 46px 0 0;
   text-align: right;
+}
+
+.info-card--players .info-card__copy h2 {
+  margin-bottom: 32px;
+  line-height: 1.08;
 }
 
 .protection {
@@ -1143,7 +1148,15 @@ button:focus-visible {
 @media (min-width: 1200px) and (max-width: 1599px) {
   .info-card__copy {
     max-width: 52%;
-    padding-top: clamp(72px, 6.5625vw, 105px);
+    padding-top: clamp(60px, 5.13vw, 70px);
+  }
+
+  .info-card__copy h2 {
+    font-size: clamp(34px, calc(3.39vw - 5.56px), var(--type-display));
+  }
+
+  .info-card__copy p {
+    font-size: clamp(20px, calc(2.04vw - 3.43px), var(--type-copy));
   }
 
   .info-card__loungers {
@@ -1152,7 +1165,16 @@ button:focus-visible {
 
   .info-card--players .info-card__copy {
     max-width: 55%;
-    padding-top: clamp(64px, 4.6875vw, 75px);
+    padding-top: clamp(40px, 3.67vw, 46px);
+  }
+
+  .info-card--players .info-card__copy h2 {
+    margin-bottom: clamp(28px, calc(2.71vw - 4.45px), 32px);
+    font-size: clamp(34px, calc(3.39vw - 5.56px), var(--type-display));
+  }
+
+  .info-card--players .info-card__copy p {
+    font-size: clamp(20px, calc(2.04vw - 3.43px), var(--type-copy));
   }
 
   .info-card__fighters {
@@ -1319,7 +1341,11 @@ button:focus-visible {
 
   .info-card__copy {
     max-width: 52%;
-    padding-top: 82px;
+    padding-top: clamp(40px, 5.55vw, 67px);
+  }
+
+  .info-card__copy h2 {
+    font-size: clamp(22px, calc(3.39vw - 2.71px), var(--type-display));
   }
 
   .info-card__heart-eyes {
@@ -1327,13 +1353,8 @@ button:focus-visible {
     height: auto;
   }
 
-  .info-card__copy h2,
-  .info-card--players .info-card__copy h2 {
-    font-size: 34px;
-  }
-
   .info-card__copy p {
-    font-size: 19px;
+    font-size: clamp(16px, calc(2.04vw - 1.63px), var(--type-copy));
   }
 
   .info-card__fighters {
@@ -1342,7 +1363,16 @@ button:focus-visible {
 
   .info-card--players .info-card__copy {
     max-width: 55%;
-    padding-top: 68px;
+    padding-top: clamp(27px, 3.65vw, 44px);
+  }
+
+  .info-card--players .info-card__copy h2 {
+    margin-bottom: clamp(19px, calc(2.71vw - 2.17px), 30px);
+    font-size: clamp(22px, calc(3.39vw - 2.71px), var(--type-display));
+  }
+
+  .info-card--players .info-card__copy p {
+    font-size: clamp(16px, calc(2.04vw - 1.63px), var(--type-copy));
   }
 
   .protection {
