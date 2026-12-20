@@ -424,6 +424,7 @@ button:focus-visible {
   width: 169px;
   height: 152px;
   object-fit: contain;
+  transform: rotate(-15deg);
 }
 
 .info-card--players {
