@@ -871,6 +871,18 @@ button:focus-visible {
   transform: rotate(-15deg) scaleY(-1);
 }
 
+.rating-tile__mascot {
+  position: absolute;
+  z-index: 2;
+  display: none;
+  top: -63px;
+  left: -72px;
+  width: 117px;
+  height: 154px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
 .rating-tile > strong {
   position: absolute;
   top: 10px;
@@ -2330,11 +2342,6 @@ button:focus-visible {
     padding: var(--space-3);
   }
 
-  .rating-tile {
-    transform: scale(0.94);
-    transform-origin: left center;
-  }
-
   .call-to-action__character {
     width: clamp(44px, 13.75vw, 54px);
     height: auto;
@@ -2387,16 +2394,6 @@ button:focus-visible {
     display: none;
   }
 
-  .community-graphic__character--mobile {
-    display: block;
-    top: auto;
-    right: auto;
-    bottom: -10px;
-    left: calc(-1 * min(72px, 17vw));
-    width: 117px;
-    height: 154px;
-  }
-
   .reviews-panel .community-avatar {
     display: none;
   }
@@ -2436,12 +2433,6 @@ button:focus-visible {
 
 }
 
-@media (min-width: 480px) and (max-width: 559.99px) {
-  .reviews-summary__title {
-    padding-left: clamp(96px, 26vw, 150px);
-  }
-}
-
 @media (min-width: 560px) and (max-width: 900px) {
   .reviews-summary {
     flex-direction: row;
@@ -2453,7 +2444,6 @@ button:focus-visible {
   .reviews-summary__title {
     align-items: flex-start;
     text-align: left;
-    padding-right: var(--space-6);
     padding-left: 0;
   }
 
@@ -2469,49 +2459,36 @@ button:focus-visible {
     flex: 0 0 242px;
     width: 242px;
     align-self: center;
-    margin-right: var(--space-6);
   }
 
-  .community-graphic__character--mobile {
-    bottom: -8px;
-    left: calc(-1 * clamp(40px, 6vw, 64px));
-    width: clamp(72px, 10vw, 96px);
-    height: auto;
-    aspect-ratio: 117 / 154;
-  }
-
-  .rating-tile__reaction {
-    right: calc(-1 * clamp(24px, 4vw, 40px));
-    width: clamp(64px, 8vw, 80px);
-    height: auto;
-    aspect-ratio: 105 / 95;
-  }
-}
-
-@media (max-width: 479.99px) {
-  .reviews-summary__title {
-    padding-left: clamp(32px, 12vw, 72px);
-  }
 }
 
 @media (max-width: 559.99px) {
   .reviews-summary {
-    gap: var(--space-12);
+    gap: var(--space-4);
   }
 
-  .community-graphic__character--mobile {
-    bottom: -8px;
-    left: calc(-1 * var(--space-5));
-    width: clamp(80px, 20vw, 96px);
-    height: auto;
-    aspect-ratio: 117 / 154;
+  .rating-tile {
+    position: relative;
+    left: clamp(24px, 8vw, 36px);
   }
+}
 
+@media (max-width: 1199.99px) {
+  .rating-tile__mascot {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
   .rating-tile__reaction {
-    right: -12px;
-    width: 80px;
-    height: auto;
-    aspect-ratio: 105 / 95;
+    right: -8px;
+  }
+}
+
+@media (min-width: 900.01px) and (max-width: 1200px) {
+  .rating-tile__reaction {
+    right: clamp(-50px, calc(118px - 14vw), -8px);
   }
 }
 
