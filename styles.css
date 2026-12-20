@@ -869,16 +869,21 @@ button:focus-visible {
   position: relative;
   flex: 1;
   min-height: 0;
-  padding-top: 14px;
+  padding-top: 15px;
 }
 
 .review-card__copy h4 {
-  position: relative;
-  z-index: 1;
-  margin: 0 0 calc(var(--space-5) + var(--space-2)) 24px;
+  margin: 0 0 6px;
   font-size: 21px;
   font-weight: 700;
   line-height: 1.3;
+}
+
+.review-card__quote {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  padding: 19px 28px 22px 26px;
 }
 
 .review-card__copy p {
@@ -891,6 +896,7 @@ button:focus-visible {
   position: absolute;
   width: 24px;
   height: auto;
+  pointer-events: none;
 }
 
 .quote--open {
@@ -900,10 +906,8 @@ button:focus-visible {
 }
 
 .quote--close {
-  position: relative;
-  top: 1.35em;
-  display: inline-block;
-  margin-left: var(--space-2);
+  right: 0;
+  bottom: 0;
 }
 
 .reviewer {
@@ -1407,6 +1411,10 @@ button:focus-visible {
 }
 
 @media (min-width: 768px) and (max-width: 899.99px) {
+  .review-card {
+    padding: 18px;
+  }
+
   .site-header {
     align-items: center;
     height: 151px;
@@ -1913,8 +1921,16 @@ button:focus-visible {
   }
 
   .review-card__copy h4 {
-    margin: 0 0 calc(var(--space-3) + var(--space-3)) 24px;
+    margin: 0 0 var(--space-2);
     font-size: 18px;
+  }
+
+  .review-card__quote {
+    padding: 16px 24px 18px 22px;
+  }
+
+  .quote {
+    width: 20px;
   }
 
   .review-card__copy p {
