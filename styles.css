@@ -671,18 +671,18 @@ button:focus-visible {
 
 .community-graphic {
   position: absolute;
-  top: 201px;
-  left: 14px;
+  top: -20px;
+  left: -644px;
   width: 600px;
   height: 600px;
 }
 
 .community-orb {
   position: absolute;
-  top: 72px;
-  left: 63px;
-  width: 464.5px;
-  height: 461.8px;
+  top: 0;
+  left: 0;
+  width: 600px;
+  height: 600px;
   animation: community-orb-float 8s ease-in-out infinite;
 }
 
@@ -698,34 +698,34 @@ button:focus-visible {
   position: absolute;
   display: grid;
   place-items: center;
-  width: 64px;
-  height: 64px;
+  width: 128px;
+  height: 128px;
   border-radius: 50%;
   background: var(--color-panel-light);
 }
 
 .community-avatar img {
-  width: 56px;
-  height: 56px;
+  width: calc(100% - 12px);
+  height: calc(100% - 12px);
   border: 3px solid var(--color-pink);
   border-radius: 50%;
   object-fit: cover;
 }
 
 .community-avatar--one {
-  top: 74px;
-  left: 78px;
+  top: 76px;
+  left: 113px;
 }
 
 .community-avatar--two {
-  top: 1px;
-  right: 15px;
+  top: 210px;
+  right: 36px;
 }
 
 .community-avatar--three {
   z-index: 2;
-  bottom: 85px;
-  left: 178px;
+  top: 380px;
+  left: 78px;
 }
 
 @keyframes community-orb-float {
@@ -744,12 +744,20 @@ button:focus-visible {
   z-index: 3;
   top: auto;
   right: auto;
-  bottom: -10px;
-  left: calc(-1 * min(72px, 17vw));
-  width: 117px;
-  height: 154px;
+  bottom: auto;
+  left: -729px;
+  width: 281px;
+  height: 369px;
   object-fit: contain;
   pointer-events: none;
+}
+
+.community-graphic__character--mobile {
+  display: none;
+}
+
+.community-graphic__character--desktop {
+  top: 203px;
 }
 
 .review-decoration {
@@ -784,8 +792,8 @@ button:focus-visible {
 }
 
 .reviews-panel > .community-graphic {
-  top: -44px;
-  left: -739px;
+  top: -20px;
+  left: -644px;
   z-index: 0;
 }
 
@@ -1292,72 +1300,131 @@ button:focus-visible {
   }
 
   .reviews {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-6);
-    width: calc(100% - var(--edge-gutter) * 2);
-    height: auto;
+    position: relative;
+    display: block;
+    width: min(calc(100% - 80px), var(--review-width));
+    height: var(--review-height);
     margin: 6px auto 0;
   }
 
-  .reviews-heading,
-  .reviews-panel {
-    position: relative;
-    inset: auto;
-    width: 100%;
-    max-width: none;
+  .reviews-heading {
+    position: absolute;
+    top: 0;
+    left: 5.7%;
+    width: 80%;
   }
 
   .reviews-heading h2 {
-    font-size: clamp(40px, 5vw, var(--type-heading));
+    font-size: clamp(40px, 4vw, var(--type-heading));
   }
 
   .reviews-heading p {
     margin-top: var(--space-4);
-    font-size: 20px;
+    font-size: clamp(16px, 1.5vw, 24px);
   }
 
   .review-decoration {
-    display: none;
+    display: block;
   }
 
   .reviews-panel {
-    height: auto;
+    position: absolute;
+    top: 221px;
+    left: 48.7%;
+    width: min(49.1%, 735px);
+    height: 542px;
+    padding: clamp(16px, 1.5vw, 24px);
+    gap: var(--space-5);
+    border-radius: var(--radius-panel);
   }
 
   .reviews-panel > .community-graphic {
-    top: -24px;
-    right: -24px;
-    bottom: -24px;
-    left: -24px;
-    width: auto;
+    top: -20px;
+    right: auto;
+    bottom: auto;
+    left: -88%;
+    width: 81.63%;
     height: auto;
-    clip-path: inset(24px round var(--radius-review));
+    aspect-ratio: 1;
+    clip-path: none;
   }
 
   .community-orb {
-    top: -159px;
-    right: -95px;
-    left: auto;
-    width: 600px;
-    height: 600px;
+    top: 0;
+    right: auto;
+    left: 0;
+    width: 100%;
+    height: 100%;
   }
 
   .community-graphic__sphere {
-    opacity: 0.32;
+    opacity: 0.72;
   }
 
-  .reviews-panel .community-avatar {
+  .community-graphic__character--desktop {
+    display: block;
+    top: 37.45%;
+    left: -99%;
+    width: 38.2%;
+    height: auto;
+    aspect-ratio: 281 / 369;
+  }
+
+  .community-graphic__character--mobile {
     display: none;
   }
 
+  .reviews-panel .community-avatar {
+    display: grid;
+    width: 21.33%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .community-avatar img {
+    width: calc(100% - 12px);
+    height: calc(100% - 12px);
+  }
+
+  .community-avatar--one {
+    top: 12.67%;
+    left: 18.83%;
+  }
+
+  .community-avatar--two {
+    top: 35%;
+    right: 6%;
+    left: auto;
+  }
+
+  .community-avatar--three {
+    top: 63.33%;
+    left: 13%;
+    bottom: auto;
+  }
+
+  .reviews-summary__brand > img {
+    flex-basis: clamp(34px, 3.25vw, 52px);
+    width: clamp(34px, 3.25vw, 52px);
+    height: auto;
+  }
+
+  .reviews-summary__brand h3 {
+    font-size: clamp(26px, 3vw, 48px);
+  }
+
+  .reviews-summary__title > p {
+    font-size: clamp(10px, 0.875vw, 14px);
+  }
+
   .review-cards {
-    min-height: 362px;
+    min-height: 0;
   }
 
   .review-card {
-    height: auto;
-    min-height: 362px;
+    min-height: 0;
+    height: 362px;
+    padding: clamp(14px, 1.4vw, 22px);
   }
 }
 
@@ -2321,6 +2388,20 @@ button:focus-visible {
     opacity: 0.32;
   }
 
+  .community-graphic__character--desktop {
+    display: none;
+  }
+
+  .community-graphic__character--mobile {
+    display: block;
+    top: auto;
+    right: auto;
+    bottom: -10px;
+    left: calc(-1 * min(72px, 17vw));
+    width: 117px;
+    height: 154px;
+  }
+
   .reviews-panel .community-avatar {
     display: none;
   }
@@ -2335,6 +2416,8 @@ button:focus-visible {
   }
 
   .reviews-summary__title {
+    position: relative;
+    z-index: 4;
     display: flex;
     flex-direction: column;
     align-items: center;
