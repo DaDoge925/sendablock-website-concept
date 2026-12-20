@@ -546,6 +546,7 @@ button:focus-visible {
   top: 38px;
   left: 323px;
   width: 168px;
+  transform: scaleX(-1);
 }
 
 .protection-decoration--fighting {
