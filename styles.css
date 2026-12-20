@@ -2436,9 +2436,37 @@ button:focus-visible {
 
 }
 
-@media (min-width: 480px) and (max-width: 899.99px) {
+@media (min-width: 480px) and (max-width: 559.99px) {
   .reviews-summary__title {
     padding-left: clamp(96px, 26vw, 150px);
+  }
+}
+
+@media (min-width: 560px) and (max-width: 899.99px) {
+  .reviews-summary {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .reviews-summary__title {
+    align-items: flex-end;
+    text-align: right;
+    padding-left: 0;
+  }
+
+  .reviews-summary__brand {
+    justify-content: flex-end;
+  }
+
+  .reviews-summary__title > p {
+    text-align: right;
+  }
+
+  .rating-tile {
+    flex: 0 0 242px;
+    width: 242px;
+    align-self: center;
   }
 }
 
