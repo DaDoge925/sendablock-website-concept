@@ -190,9 +190,9 @@ button:focus-visible {
   display: flex;
   align-items: flex-start;
   width: min(calc(100% - var(--edge-gutter) * 2), 1436px);
-  height: 151px;
-  margin: 67px auto 0;
-  padding-right: 88px;
+  height: 132px;
+  margin: 48px auto 0;
+  padding-right: 72px;
 }
 
 .brand,
@@ -201,6 +201,12 @@ button:focus-visible {
   flex: 0 0 318px;
   width: 318px;
   height: 151px;
+}
+
+.brand {
+  flex-basis: 280px;
+  width: 280px;
+  height: 133px;
 }
 
 .brand img,
@@ -260,11 +266,11 @@ button:focus-visible {
 }
 
 .button--header {
-  flex: 0 0 239px;
-  width: 239px;
-  height: 91px;
-  margin: 13px 0 0 auto;
-  font-size: 40px;
+  flex: 0 0 210px;
+  width: 210px;
+  height: 76px;
+  margin: 10px 0 0 auto;
+  font-size: 34px;
 }
 
 .menu-toggle {
