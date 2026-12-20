@@ -2473,11 +2473,18 @@ button:focus-visible {
   }
 
   .community-graphic__character--mobile {
-    left: calc(-1 * var(--space-6));
+    bottom: -8px;
+    left: calc(-1 * clamp(40px, 6vw, 64px));
+    width: clamp(72px, 10vw, 96px);
+    height: auto;
+    aspect-ratio: 117 / 154;
   }
 
   .rating-tile__reaction {
-    right: calc(-1 * var(--space-6));
+    right: calc(-1 * clamp(24px, 4vw, 40px));
+    width: clamp(64px, 8vw, 80px);
+    height: auto;
+    aspect-ratio: 105 / 95;
   }
 }
 
@@ -2489,15 +2496,22 @@ button:focus-visible {
 
 @media (max-width: 559.99px) {
   .reviews-summary {
-    gap: var(--space-6);
+    gap: var(--space-12);
   }
 
   .community-graphic__character--mobile {
+    bottom: -8px;
     left: calc(-1 * var(--space-5));
+    width: clamp(80px, 20vw, 96px);
+    height: auto;
+    aspect-ratio: 117 / 154;
   }
 
   .rating-tile__reaction {
     right: -12px;
+    width: 80px;
+    height: auto;
+    aspect-ratio: 105 / 95;
   }
 }
 
