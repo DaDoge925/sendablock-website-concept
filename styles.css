@@ -692,15 +692,6 @@ button:focus-visible {
   object-fit: contain;
 }
 
-.review-decoration__thumb {
-  position: absolute;
-  top: 282px;
-  right: -22px;
-  width: 89px;
-  height: 75px;
-  object-fit: contain;
-}
-
 .reviews-panel {
   position: absolute;
   top: 221px;
@@ -711,7 +702,7 @@ button:focus-visible {
   width: 735px;
   height: 542px;
   padding: var(--space-6);
-  overflow: hidden;
+  overflow: visible;
   border-radius: var(--radius-panel);
   background: var(--color-panel);
 }
@@ -765,11 +756,22 @@ button:focus-visible {
   flex: 0 0 242px;
   width: 242px;
   height: 74px;
-  overflow: hidden;
+  overflow: visible;
   border-radius: var(--radius-review);
   background: var(--color-panel-light);
   color: var(--color-panel-dark);
   font-family: var(--font-ui);
+}
+
+.rating-tile__reaction {
+  position: absolute;
+  z-index: 1;
+  right: -62px;
+  bottom: -30px;
+  width: 89px;
+  height: 75px;
+  object-fit: contain;
+  pointer-events: none;
 }
 
 .rating-tile > strong {
