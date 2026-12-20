@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="69.0625" height="69.0625" viewBox="0 0 69.0625 69.0625" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Gem">
+<mask id="mask0_0_153" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="70" height="70">
+<g id="Gem Shape">
+<path id="Gem Outline" d="M28.4375 0H40.625L69.0625 28.4375V40.625L40.625 69.0625H28.4375L0 40.625V28.4375L28.4375 0Z" fill="white"/>
+<g id="Gem Facets">
+<path id="Gem Facet" d="M29.6875 6.875H39.375L62.1875 29.6875V39.375L39.375 62.1875H29.6875L6.875 39.375V29.6875L29.6875 6.875Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path id="Gem Facet_2" d="M34.5313 18.125L50.9375 34.5312L34.5313 50.9375L18.125 34.5312L34.5313 18.125Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path id="Gem Facet_3" d="M29.6875 6.875L34.5313 18.125L39.375 6.875M62.1875 29.6875L50.9375 34.5313L62.1875 39.375M39.375 62.1875L34.5313 50.9375L29.6875 62.1875M6.875 39.375L18.125 34.5313L6.875 29.6875" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_0_153)">
+<path id="Gem Highlight" d="M84.5313 -10.7812H-15.4687V89.2188H84.5313V-10.7812Z" fill="white"/>
+</g>
+</g>
+</svg>
