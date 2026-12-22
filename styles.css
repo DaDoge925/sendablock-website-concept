@@ -1228,6 +1228,8 @@ button:focus-visible {
 }
 
 .site-footer__credit {
+  /* Temporarily hidden; kept in the markup for later use. */
+  display: none;
   position: absolute;
   top: 170px;
   right: 0;
